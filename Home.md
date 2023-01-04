@@ -21,7 +21,7 @@ How do annual members and casual riders use Cyclistic bikes differently?
 <h2> RStudio </h2>
   <h3> Step 1: Importing Data into R-Studio</h3>
 Uploaded files using "readr" package
-(![Uploaded files using "readr" package](https://user-images.githubusercontent.com/114360846/210445546-fca6ea99-e6dc-4b8f-aabe-603f2863f777.png))
+![Packages and Importing](https://github.com/lionmetals/cyclistic_bikeshare_study/blob/0dd7c30c72c042b4f974c1bab1731b731b2de89b/images/Screenshot%202023-01-03%20at%205.26.42%20PM.png)
 
   <h3>Step 2: Combining all files into a single DataFrame</h3>
 -Combined all files into a Single Data frame named "df"
