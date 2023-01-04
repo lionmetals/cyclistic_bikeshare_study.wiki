@@ -8,7 +8,7 @@ You are a junior data analyst working in the marketing analyst team at Cyclistic
 How do annual members and casual riders use Cyclistic bikes differently?
 
 <h2> Programming Tool Used:</h2>
-<b>RStudio</b>:Great tool for analyzing and visualizing large data-sets 
+<b>RStudio</b>: Great tool for analyzing and visualizing large data-sets 
 
 <h2>Prepare and Process Data:</h2>
 <ul>
@@ -41,7 +41,7 @@ How do annual members and casual riders use Cyclistic bikes differently?
 <br><img width="351" alt="Screenshot 2023-01-04 at 10 03 20 AM" src="https://user-images.githubusercontent.com/114360846/210620267-03dc5798-a853-49d5-ae87-875467173324.png">
 
   <h3>Step 6: Calculations</h3>
-<h4>Total number of rides and average duration by user type (member vs. casual)</h4>
+<b>Total number of rides and average duration by user type (member vs. casual)</b>
 <ul>
 <b>Input:</b>
 <br><img width="381" alt="Screenshot 2023-01-04 at 10 13 36 AM" src="https://user-images.githubusercontent.com/114360846/210621871-2e3420f9-80af-4cfc-bf04-46b2928edb27.png">
@@ -51,9 +51,8 @@ How do annual members and casual riders use Cyclistic bikes differently?
 </ul>
 
 <br>
-<h4>Total number of rides by bike type (classic vs electric) and user type (member vs casual)
+<b>Total number of rides by bike type (classic vs electric) and user type (member vs casual)</b>
 <ul>
-<br>
 <b>Input:</b>
 <br><img width="332" alt="Screenshot 2023-01-04 at 10 26 13 AM" src="https://user-images.githubusercontent.com/114360846/210624003-8d5750f3-1d09-46be-8e49-f7f36b23da17.png">
 <br><br>
@@ -63,49 +62,78 @@ How do annual members and casual riders use Cyclistic bikes differently?
 </ul>
 
   <h3>Step 7: Making Graphs</h3>
-Number of Rides by Day of Week and User Type
-Input 
-![Screenshot 2023-01-03 at 3 43 31 PM](https://user-images.githubusercontent.com/114360846/210459541-e0ba01fb-d00e-4d39-814b-c23ad5cec26e.png)
-
-Output
+<b>1) Total number of rides per day by user type</b>
+<ul>
+<b>Input:</b>
+<br>
+<img width="806" alt="Screenshot 2023-01-04 at 11 16 38 AM" src="https://user-images.githubusercontent.com/114360846/210632081-7bff0ed8-3412-4321-bc84-e3bcd3ed52fe.png">
+<br>
+<b>Output:</b>
 
 ![45ed3f87-579d-4a47-ab7f-4b8072243a0a](https://user-images.githubusercontent.com/114360846/210459581-4c24e7ed-ff13-4d32-a707-e4304fd5aa3f.png)
+<br>
+<b>Analysis:</b>
+<ul>
+<li>Greatest discrepancies during the <b>weekday</b> (Monday through Friday)</li>
+<ul>
+<li>Members take take approximately twice the number of rides as casuals do during this time</li>
+</ul>
+</ul>
+</ul>
 
-Analysis:
--Greatest discrepancies during the weekday (Monday through Friday)
-  -Members take take approximately twice the number of rides as casuals do during this time
 
-Average Duration 
-Input:
-![Screenshot 2023-01-03 at 4 08 16 PM](https://user-images.githubusercontent.com/114360846/210461659-fe6d86c3-1689-4df7-9bec-4f123a0f1b34.png)
+<b>2) Average duration of rides per day by user type</b>
+<ul>
+<b>Input:</b>
+<br>
+<img width="974" alt="Screenshot 2023-01-04 at 11 22 54 AM" src="https://user-images.githubusercontent.com/114360846/210633135-8d681b2e-c0af-4dcb-a3df-67db6fc9ed20.png">
 
-Output:
+<b>Output:</b>
+<br>
 ![bc2ca5b1-3243-45d8-9e0a-7153ef717914](https://user-images.githubusercontent.com/114360846/210461691-6bfe77ac-9dba-44c3-91e1-c68fc918a9b8.png)
 
+<b>Analysis:</b>
+<ul>
+<li>Casuals' average ride length is ~2x longer than members', regardless of the day</li>
+</ul>
+</ul>
 
-Analysis:
--Casuals ride for a longer duration, regardless of the day
+<b>3) Bike-share usage by bike and user type</b>
+<ul>
+<b>Input:</b>
+<br>
+<img width="781" alt="Screenshot 2023-01-04 at 11 28 12 AM" src="https://user-images.githubusercontent.com/114360846/210634010-492ff091-99c0-4f4b-bc23-37ff2e3ee1ac.png">
 
-Bike Type vs. User Type
-Input:
-![Screenshot 2023-01-03 at 3 39 44 PM](https://user-images.githubusercontent.com/114360846/210459199-4b93df65-9cd2-4a36-bfb7-6a04c4bffe1c.png)
+<b>Output:</b>
+<br>![cf373c6c-4b6b-4468-9db6-4baf85b2a119](https://user-images.githubusercontent.com/114360846/210459284-7b651e95-fdec-441b-8bc1-c504f10c6f4e.png)
+<br>
+<b>Analysis:</b>
+<ul>
+<li>Members use classic and electric bikes equally while casuals prefer electric bikes</li>
+</ul>
+</ul>
 
-Output:
-![cf373c6c-4b6b-4468-9db6-4baf85b2a119](https://user-images.githubusercontent.com/114360846/210459284-7b651e95-fdec-441b-8bc1-c504f10c6f4e.png)
+<h2>Recommendations</h2>
+<b>Problem:</b> Not many casual users during the weekday
+<br>
+<b>Solution:</b> Run a cheaper, weekday only, membership program
+<br>
+<br>
+<b>Problem:</b> Casual riders average duration is much longer (~2x) than members. This creates a slower "flow" of available bikes.
+<br>
+<b>Solution:</b> Offer time-sensitive passes that automatically upgrade to provide you the best fare (how bus passes work in Portland, Oregon). Example: First ride gives you an unlimited pass for first 2.5hrs. Then, if you need to purchase another pass after the 2.5hr window during the same day, you automatically get upgraded to an unlimited Day Pass (unlimited rides until 11:59pm that day). If you acquire more than a set number of Day Passes (i.e. 20), then you get automatically upgraded to a "Member" for the month. This will organically create more monthly pass holders since users will know that they will:
+<br>
+<br>
+<ul>
+<ul>
+<b><li>Always get the best fair</li>
+<li>Save more by riding more frequently</li>
+<li>Not have to pay any upfront costs</li></b>
+</ul>
+</ul>
+<br>
+<br>
 
-
-Recommendations
-Problem: Not many casual users during the weekday.
-Solution: Run a weekday only membership program:
-
-Problem: Casual riders average duration is much longer (~2x) than members. This creates a slower "flow" of available bikes.
-Solution: Offer time-sensitive passes that automatically upgrade to provide you the best fare (how bus passes work in Portland, Oregon). Example: First ride gives you an unlimited pass for first 2.5hrs. Then if you need to purchase another unlimited pass in the same day, it automatically upgrades you to a Day Pass. If you acquire more than a set number of Day Passes (i.e. 20), then you get automatically upgraded to a "Member" for the month. This will organically create more monthly pass holders since users will know that they will:
-
--Always get the best fair
--Save more by riding more frequently
--Not have to pay any upfront costs
-
-Problem: Members prefer classic bikes more than casual riders.
-Solution: Offer more electric bikes as there might not be enough in circulation for the all of those who want it (would need further data for this analysis).
-
-***
+<b>Problem:</b> Members prefer classic bikes more than casual riders.
+<br>
+<b>Solution:</b> Offer more electric bikes as there might not be enough in circulation for the all of those who want it (would need further data for this analysis).
