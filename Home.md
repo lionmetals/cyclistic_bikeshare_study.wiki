@@ -4,7 +4,6 @@
 <h2>Scenario:</h2>
 You are a junior data analyst working in the marketing analyst team at Cyclistic, a bike-share company in Chicago. The director of marketing believes the company’s future success depends on maximizing the number of annual memberships. Therefore, your team wants to understand how casual riders and annual members use Cyclistic bikes differently. From these insights, your team will design a new marketing strategy to convert casual riders into annual members. But first, Cyclistic executives must approve your recommendations, so they must be backed up with compelling data insights and professional data visualizations
 
-
 <h2>Business Task:</h2>
 How do annual members and casual riders use Cyclistic bikes differently?
 
@@ -21,12 +20,11 @@ How do annual members and casual riders use Cyclistic bikes differently?
 <h2> RStudio </h2>
   <h3> Step 1: Importing Data into R-Studio</h3>
 Uploaded files using "readr" package
-![Screenshot 2023-01-03 at 1 38 16 PM](https://user-images.githubusercontent.com/114360846/210445546-fca6ea99-e6dc-4b8f-aabe-603f2863f777.png)
-
+(![Uploaded files using "readr" package](https://user-images.githubusercontent.com/114360846/210445546-fca6ea99-e6dc-4b8f-aabe-603f2863f777.png))
 
   <h3>Step 2: Combining all files into a single DataFrame</h3>
 -Combined all files into a Single Data frame named "df"
-![Screenshot 2023-01-03 at 1 39 24 PM](https://user-images.githubusercontent.com/114360846/210445691-da16ad95-aa57-4dfd-9ed2-1fafd9a1a0cd.png)
+![](https://user-images.githubusercontent.com/114360846/210445691-da16ad95-aa57-4dfd-9ed2-1fafd9a1a0cd.png)
 
   <h3>Step 3: Created new column:ride_length</h3>
   ![Screenshot 2023-01-03 at 2 07 40 PM](https://user-images.githubusercontent.com/114360846/210449303-fe171ce7-b95c-42ee-a43d-452fa571f0a9.png)
