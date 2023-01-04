@@ -16,6 +16,7 @@ How do annual members and casual riders use Cyclistic bikes differently?
   <li>Data from previous 12 months (2021-12 to 2022-11)</li>
   <li>Data Includes: User IDs, user type, bike type, start & end details (times, positions, station names & IDs)</li>
   <li>Copied data set into separate folder called "data" on my desktop</li>
+</ul>
 
 <h2> RStudio </h2>
   <h3> Step 1: Importing Data into R-Studio</h3>
