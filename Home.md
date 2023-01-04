@@ -20,37 +20,47 @@ How do annual members and casual riders use Cyclistic bikes differently?
 
 <h2> RStudio </h2>
   <h3> Step 1: Importing Data into R-Studio</h3>
-Uploaded files using "readr" package
-![Packages and Importing](https://github.com/lionmetals/cyclistic_bikeshare_study/blob/0dd7c30c72c042b4f974c1bab1731b731b2de89b/images/Screenshot%202023-01-03%20at%205.26.42%20PM.png)
+<img width="513" alt="Screenshot 2023-01-03 at 5 26 42 PM" src="https://user-images.githubusercontent.com/114360846/210617334-ceabf5bf-070f-42a8-815a-eb49cd0434b4.png">
+
 
   <h3>Step 2: Combining all files into a single DataFrame</h3>
--Combined all files into a Single Data frame named "df"
-![](https://user-images.githubusercontent.com/114360846/210445691-da16ad95-aa57-4dfd-9ed2-1fafd9a1a0cd.png)
+<li>Combined all files into a Single Data frame named "df"</li>
+<br><img width="500" alt="Screenshot 2023-01-04 at 9 50 19 AM" src="https://user-images.githubusercontent.com/114360846/210618098-4ebdb7b6-f1aa-4b7f-a94c-22d5d5b95773.png">
 
-  <h3>Step 3: Created new column:ride_length</h3>
-  ![Screenshot 2023-01-03 at 2 07 40 PM](https://user-images.githubusercontent.com/114360846/210449303-fe171ce7-b95c-42ee-a43d-452fa571f0a9.png)
+  <h3>Step 3: Creating new column:ride_length</h3>
+<li>Calculated duration of each ride by subtracting start and end times</li>
+<br><img width="440" alt="Screenshot 2023-01-04 at 9 53 23 AM" src="https://user-images.githubusercontent.com/114360846/210618651-3feeb3cd-b7e4-4db7-bea5-1cce2d3b9bf0.png">
 
   <h3>Step 4: Further Clean-Up and v2</h3>
--Various trips where ride_length returns a negative duration. These entries were omitted from the data_frame.
--The rideable_type "docked_bike" designates bikes that were taken out of circulation by Cyclistic to assess for quality control
--Decreased from 5733351 to 5552874 observations
-![Screenshot 2023-01-03 at 2 24 20 PM](https://user-images.githubusercontent.com/114360846/210451330-29ce7149-44f8-4daf-9f90-8d6a8c973219.png)
+<li>Making a second version of the data frame since I will be omitting rows with with a negative trip duration as well as any "docked_bikes" since these were taken out of circulation by Cyclistic. This decreased observations from 5733351 to 5552874</li>
+<br><img width="600" alt="Screenshot 2023-01-04 at 9 57 27 AM" src="https://user-images.githubusercontent.com/114360846/210619311-e569788f-8ec9-48dd-ac40-7c63038d3b0f.png">
 
-  <h3>Step 5: Add Data</h3>
-![Screenshot 2023-01-03 at 2 19 04 PM](https://user-images.githubusercontent.com/114360846/210450653-69e9206d-fa87-4f23-96e2-f9f38fb51c00.png)
+  <h3>Step 5: Adding Columns about Date for Easier Analysis</h3>
+<img width="600" alt="Screenshot 2023-01-04 at 10 02 30 AM" src="https://user-images.githubusercontent.com/114360846/210620113-d8c47070-408d-47b0-94a1-813a147056f8.png"><br>
+<br> New columns 
+<br><img width="351" alt="Screenshot 2023-01-04 at 10 03 20 AM" src="https://user-images.githubusercontent.com/114360846/210620267-03dc5798-a853-49d5-ae87-875467173324.png">
 
-  <h3>Step 6: Analysis</h3>
-Input:
-![Screenshot 2023-01-03 at 2 31 11 PM](https://user-images.githubusercontent.com/114360846/210452135-319ec348-d0e9-4940-b07f-d447378b603f.png)
+  <h3>Step 6: Calculations</h3>
+<h4>Total number of rides and average duration by user type (member vs. casual)</h4>
+<ul>
+<b>Input:</b>
+<br><img width="381" alt="Screenshot 2023-01-04 at 10 13 36 AM" src="https://user-images.githubusercontent.com/114360846/210621871-2e3420f9-80af-4cfc-bf04-46b2928edb27.png">
+<br>
+<b>Output:</b>
+<br><img width="354" alt="Screenshot 2023-01-04 at 10 22 24 AM" src="https://user-images.githubusercontent.com/114360846/210623338-ee716908-c0d7-40e2-8165-9aeab04529b0.png">
+</ul>
 
-Output:
-![Screenshot 2023-01-03 at 2 30 54 PM](https://user-images.githubusercontent.com/114360846/210452105-18282c71-22c9-44a0-9151-cd4942678fbe.png)
+<br>
+<h4>Total number of rides by bike type (classic vs electric) and user type (member vs casual)
+<ul>
+<br>
+<b>Input:</b>
+<br><img width="332" alt="Screenshot 2023-01-04 at 10 26 13 AM" src="https://user-images.githubusercontent.com/114360846/210624003-8d5750f3-1d09-46be-8e49-f7f36b23da17.png">
+<br><br>
+<b>Output:</b>
+<br><img width="332" alt="Screenshot 2023-01-04 at 10 26 40 AM" src="https://user-images.githubusercontent.com/114360846/210624091-05e53aa9-f2a7-406e-81be-45a2e66ce045.png">
 
-Input:
-![Screenshot 2023-01-03 at 2 32 03 PM](https://user-images.githubusercontent.com/114360846/210452226-45d9b958-db62-4181-a18a-90a3fad45dc5.png)
-Output:
-![Screenshot 2023-01-03 at 2 32 19 PM](https://user-images.githubusercontent.com/114360846/210452259-a525a285-6c96-4a0f-811c-2941bb1bcd0f.png)
-
+</ul>
 
   <h3>Step 7: Making Graphs</h3>
 Number of Rides by Day of Week and User Type
@@ -58,6 +68,7 @@ Input
 ![Screenshot 2023-01-03 at 3 43 31 PM](https://user-images.githubusercontent.com/114360846/210459541-e0ba01fb-d00e-4d39-814b-c23ad5cec26e.png)
 
 Output
+
 ![45ed3f87-579d-4a47-ab7f-4b8072243a0a](https://user-images.githubusercontent.com/114360846/210459581-4c24e7ed-ff13-4d32-a707-e4304fd5aa3f.png)
 
 Analysis:
@@ -96,3 +107,5 @@ Solution: Offer time-sensitive passes that automatically upgrade to provide you 
 
 Problem: Members prefer classic bikes more than casual riders.
 Solution: Offer more electric bikes as there might not be enough in circulation for the all of those who want it (would need further data for this analysis).
+
+***
